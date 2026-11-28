@@ -72,6 +72,7 @@
 | [0089-gray-code](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0089-gray-code) |
 | [0292-nim-game](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0292-nim-game) |
 | [0400-nth-digit](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0400-nth-digit) |
+| [0441-arranging-coins](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0441-arranging-coins) |
 | [1014-k-closest-points-to-origin](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/1014-k-closest-points-to-origin) |
 ## Backtracking
 |  |
@@ -158,6 +159,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0400-nth-digit](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0400-nth-digit) |
+| [0441-arranging-coins](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0792-binary-search](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0792-binary-search) |
@@ -206,7 +208,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
-## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
+## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
