@@ -48,6 +48,7 @@
 | ------- |
 | [0097-interleaving-string](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0097-interleaving-string) |
 | [0179-largest-number](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0179-largest-number) |
+| [0299-bulls-and-cows](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
@@ -58,6 +59,7 @@
 | ------- |
 | [0041-first-missing-positive](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0128-longest-consecutive-sequence) |
+| [0299-bulls-and-cows](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0387-first-unique-character-in-a-string) |
@@ -119,6 +121,7 @@
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0387-first-unique-character-in-a-string) |
@@ -208,7 +211,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
-## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
+## KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
