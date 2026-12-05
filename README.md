@@ -80,6 +80,7 @@
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0089-gray-code) |
+| [0095-unique-binary-search-trees-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0095-unique-binary-search-trees-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
@@ -160,6 +162,7 @@
 | [0069-sqrtx](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0400-nth-digit](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0441-arranging-coins) |
@@ -170,6 +173,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -202,6 +206,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0097-interleaving-string) |
 ## String Matching
 |  |
@@ -211,7 +216,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
-## KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm
+## KnuthÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMorrisÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/AsifQamar/DSA-with-JAVA/tree/master/0459-repeated-substring-pattern) |
